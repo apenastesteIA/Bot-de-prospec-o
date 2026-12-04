@@ -1,0 +1,8 @@
+{
+  "name": "prospeccao-inteligente",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CRM de prospeccao B2B com qualificacao baseada em evidencias e aprovacao humana",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=22"}
+}
